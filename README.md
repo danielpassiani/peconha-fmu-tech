@@ -65,6 +65,8 @@ Qualquer pessoa pode registrar que viu um animal peçonhento, informando o anima
 
 🎥 **Vídeo de demonstração (até 3 min):** [Assista no YouTube](https://youtu.be/HioajYKRvzo)
 
+📑 **Slides da apresentação final:** [PECONHA-apresentacao.pdf](docs/apresentacao/PECONHA-apresentacao.pdf)
+
 ## ▶️ 4. Como executar
 
 **Pré-requisitos:** Python 3.10 ou superior e Git.
@@ -123,7 +125,7 @@ peconha-fmu-tech/
 ├── data/               # bases públicas (CSV e JSON)
 ├── templates/          # páginas HTML
 ├── static/             # CSS, JavaScript e imagens
-└── docs/               # identidade visual e prints
+└── docs/               # identidade visual, prints e slides
 ```
 
 **Modelo de dados**
